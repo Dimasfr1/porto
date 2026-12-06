@@ -44,7 +44,7 @@ export const projects = [
     deskripsi:
       "Sistem informasi manajemen kos-kosan Rungkut, dibuat dari nol dengan PHP dan MySQL. Fitur login multi-role, modul CRUD, tagihan, dan laporan.",
     tags: ["PHP", "MySQL"],
-    link: "sikosan.free.je",
+    link: "https://sikosan.free.je/",
     image: "/simakos.png",
   },
 ];
